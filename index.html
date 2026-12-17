@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online course registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>online course registration</h1>
+    <p>welcome to our online course registration</p>
+
+    <form action="registration.php" method="POST">
+        <fieldset>
+            <legend>personal information</legend>
+
+            <label>full name:</label>
+            <input type="text" name="fullname">
+            <br><br>
+
+            <label>Email address:</label>
+            <input type="email" name="email">
+            <br><br>
+
+            <label>phone number:</label>
+            <input type="tel" name="phone">
+            <br><br>
+
+            <label>date of birth:</label>
+            <input type="date" name="dob">
+            <br><br>
+
+            <h1>select gender</h1>
+
+            <input type="radio" name="gender" value="female">female
+            <br><br>
+
+            <input type="radio" name="gender" value="male">male
+            <br><br>
+
+            <input type="radio" name="gender" value="other">other
+            <br><br>
+
+            <h2>Select Your Course</h2>
+
+            <label>Choose Course:</label>
+            <select name="course">
+                <option value="">--Select Course--</option>
+                <option value="ICT">Diploma in ICT</option>
+                <option value="Business">Diploma in Business</option>
+                <option value="Accounting">Diploma in Accounting</option>
+                <option value="law">Diploma in law</option>
+            </select>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label>Hobbies:</label>
+            <br><br>
+
+            <input type="checkbox" name="hobby[]" value="Reading">Reading
+            <br><br>
+
+            <input type="checkbox" name="hobby[]" value="Sports">Sports
+            <br><br>
+
+            <input type="checkbox" name="hobby[]" value="Music">Music
+            <br><br>
+
+            <label>Postal Address:</label>
+            <br>
+
+            <textarea name="feedback" rows="5" cols="40" placeholder="enter Postal address"></textarea>
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>

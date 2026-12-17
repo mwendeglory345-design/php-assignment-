@@ -1,0 +1,106 @@
+
+/* Body styling */
+body {
+    background: linear-gradient(135deg, #1A0F2E, #3B1B4F, #1A0F2E);
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #F4D7D4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Heading */
+h1 {
+    background-color: #3B1B4F;
+    color: #F4D7D4;
+    font-size: large;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+/* Paragraph */
+p {
+    background-color: #7A2E6F;
+    color: white;
+    padding: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Course selection */
+select {
+    width: 50%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 6px;
+    border: 2px solid #D6598F;
+    background-color: #3B1B4F;
+    color: #F4D7D4;
+    font-size: 17px;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    color: white;
+    background-color: #FF6B6B;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #D6598F;
+}
+
+/* Fieldset */
+fieldset {
+    width: 400px;
+    padding: 20px;
+    margin: 20px auto;
+    background-color: #3B1B4F;
+    border: 2px solid #D6598F;
+    border-radius: 20px;
+}
+
+/* Legend */
+legend {
+    color: #F4D7D4;
+    font-weight: bold;
+    padding: 8px;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+textarea {
+    padding: 10px;
+    margin: 8px 0;
+    border: 2px solid #D6598F;
+    border-radius: 6px;
+    background-color: #F4D7D4;
+    color: #1A0F2E;
+}
+
+/* Radio buttons and checkboxes */
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #FF6B6B;
+}
+
+@media (max-width: 600px) {
+    fieldset {
+        width: auto;
+    }
+
+    select {
+        width: 100%;
+    }
+}
